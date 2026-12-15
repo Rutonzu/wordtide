@@ -100,6 +100,8 @@ To load a build by hand:
 
 Other commands:
 
+Other commands:
+
 ```sh
 npm run package      # build Chrome and Firefox store zips into release/ (see docs/releasing.md)
 npm run size-budget  # fail if any Chrome or Firefox build entry exceeds scripts/size-budget.json
