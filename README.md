@@ -101,9 +101,12 @@ To load a build by hand:
 Other commands:
 
 ```sh
+npm run package      # build Chrome and Firefox store zips into release/ (see docs/releasing.md)
+npm run size-budget  # fail if any Chrome or Firefox build entry exceeds scripts/size-budget.json
 npm run zip:edge     # writes output/wordtide-<version>-edge.zip
 npm run record-demo  # rebuild assets/demo.gif (needs ffmpeg)
 ```
+
 
 ## Data and license
 
